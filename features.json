@@ -1,0 +1,8 @@
+{
+  "xyrobox": {
+    "access": "free",
+    "dailyMinutes": 60,
+    "cooldownHours": 12,
+    "warnings": [20, 5, 1]
+  }
+}

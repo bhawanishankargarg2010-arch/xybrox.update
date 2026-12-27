@@ -1,0 +1,19 @@
+{
+  "notifications": [
+    {
+      "id": "v4.3-beta",
+      "versionName": "4.3-beta",
+      "versionCode": 18,
+      "title": "XYBROX 4.3 beta aa gaya",
+      "description": "Naya XYROBOX aur behtar Student Board.",
+      "date": "2026-12-27",
+      "notes": [
+        "Neeche 5 buttons: Home, File Store, XYROBOX, Student Board, Settings",
+        "XYROBOX: 4 games, Music, Calculator, Tools",
+        "XYROBOX roz 60 minute free, khatam hone par 12 ghante ka lock",
+        "Student Board mein slides aur PDF se slides",
+        "Notification bell"
+      ]
+    }
+  ]
+}
