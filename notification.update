@@ -1,3 +1,4 @@
+
 {
   "notifications": [
     {
@@ -5,52 +6,43 @@
       "versionName": "4.3-beta",
       "versionCode": 18,
       "title": "🚀 XYBROX 4.3 BETA IS HERE!",
-      "description": "One Platform. More Possibilities.
-Introducing a refreshed XYBROX experience with a redesigned XYROBOX, an improved Student Board, and a more streamlined navigation system.",
+      "description": "One Platform. More Possibilities.\nIntroducing a refreshed XYBROX experience with a redesigned XYROBOX, an improved Student Board, and a more streamlined navigation system.",
       "date": "2026-12-27",
       "notes": [
-         ✨ What's New?
-
-🎮 XYROBOX — Your Utility & Entertainment Hub
-
-- 4 built-in games
-- Music
-- Calculator
-- Additional utility tools
-- 60 minutes of daily free usage
-- 12-hour cooldown after the daily usage limit is reached
-
-🎓 Improved Student Board
-
-- Create and manage slides
-- Generate slides from PDF documents
-- An improved student-focused experience
-
-🧭 Redesigned Navigation
-
-Five dedicated navigation tabs:
-
-1. Home
-2. File Store
-3. XYROBOX
-4. Student Board
-5. Settings
-
-🔔 Notification Center
-
-- Notification bell for app updates and announcements.
-
-🌐 Language Preferences — Planned Improvement
-
-A centralized language setting is intended to make the entire app adapt to the selected language, including menus, buttons, notifications and supported screens.
-
-A New Chapter for XYBROX
-
-This is a Beta release. Some features and improvements may continue to evolve as we test and refine the experience.
-
-Thank you for being part of XYBROX.
-
-XYBROX — One Platform. More Possibilities.
+        "✨ What's New?",
+        "",
+        "🎮 XYROBOX — Your Utility & Entertainment Hub",
+        "- 4 built-in games",
+        "- Music",
+        "- Calculator",
+        "- Additional utility tools",
+        "- 60 minutes of daily free usage",
+        "- 12-hour cooldown after the daily usage limit is reached",
+        "",
+        "🎓 Improved Student Board",
+        "- Create and manage slides",
+        "- Generate slides from PDF documents",
+        "- An improved student-focused experience",
+        "",
+        "🧭 Redesigned Navigation",
+        "Five dedicated navigation tabs:",
+        "1. Home",
+        "2. File Store",
+        "3. XYROBOX",
+        "4. Student Board",
+        "5. Settings",
+        "",
+        "🔔 Notification Center",
+        "- Notification bell for app updates and announcements.",
+        "",
+        "🌐 Language Preferences — Planned Improvement",
+        "A centralized language setting is intended to make the entire app adapt to the selected language.",
+        "",
+        "A New Chapter for XYBROX",
+        "This is a Beta release. Some features and improvements may continue to evolve as we test and refine the experience.",
+        "",
+        "Thank you for being part of XYBROX.",
+        "XYBROX — One Platform. More Possibilities."
       ]
     }
   ]
