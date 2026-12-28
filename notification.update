@@ -1,11 +1,11 @@
 {
   "notifications": [
     {
-      "id": "v4.4.1-update",
+      "id": "v4.4.2-update",
       "type": "update",
       "versionName": "4.4.1-beta",
-      "versionCode": 20,
-      "title": "🚀 XYBROX 4.4.1 aa gaya",
+      "versionCode": 21,
+      "title": "🚀 XYBROX 4.4.2 aa gaya",
       "description": "Behtar Notification Center.",
       "date": "2026-12-28",
       "notes": ["Upar floating banner", "Update Now button", "Har notification ki poori details"],
