@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-28",
+  "releases": [
+    {
+      "versionCode": 22,
+      "versionName": "4.4.3",
+      "apk": "xybrox4.4.3.apk",
+      "date": "2026-12-28",
+      "size": 2636423,
+      "notes": [
+        "Update History screen with full release details and safe rollback to older signed releases.",
+        "Reliable update checks with loading state, clear errors and automatic startup check (can be disabled).",
+        "Pull-to-refresh on Home, Update History, XYROBOX and Notifications.",
+        "Updates & Version History section in Settings and update-available card on Home."
+      ],
+      "features": [
+        "Update History screen listing releases discovered from repository APK files, GitHub Releases, update-history.json and version.json.",
+        "Full release details view with version, code, date, APK name, size, availability, source and install controls.",
+        "Release discovery merges multiple repository sources and caches the last good history for offline viewing.",
+        "Older-version install and rollback flow with downgrade warnings and explicit confirmation.",
+        "Secure APK validation before install: non-empty ZIP check, package name, expected version and signing certificate match with the installed app.",
+        "Automatic update check on app start with a toggle in Settings and a manual 'Check for updates' action.",
+        "Update-available card on Home and an Updates & Version History section in Settings with version diagnostics.",
+        "Refresh support on Home, Notifications and XYROBOX via SwipeRefreshLayout."
+      ],
+      "uiImprovements": [
+        "Pull-to-refresh on Home, Update History, XYROBOX and Notifications screens.",
+        "Update History uses release cards with Latest, Installed, Older and availability badges plus a detail view.",
+        "Release detail sections (Release notes, Features, UI improvements, Bug fixes, Performance, Important changes) clearly show 'Not provided in release metadata.' when no data exists.",
+        "Download progress dialog and install status dialogs with clear success, conflict, storage, incompatible and blocked messages.",
+        "Home, Notifications and XYROBOX keep existing content visible and report refresh failures with a toast."
+      ],
+      "bugFixes": [
+        "Manual update checks no longer report 'latest' when the server cannot be reached; they show the error with a Retry action.",
+        "Refresh failures in Home, Notifications and XYROBOX no longer clear existing data or leave the spinner stuck.",
+        "APK size mismatches, incomplete downloads and oversized downloads are rejected before install.",
+        "Installing an APK with a different package name, version or signing certificate is blocked with an explanation.",
+        "Install results such as user abort, conflict, invalid APK, storage issues, incompatible or blocked installs are reported with actionable status dialogs."
+      ],
+      "performance": [
+        "Update metadata sources are fetched in parallel with a bounded wait, then merged and cached."
+      ],
+      "importantChanges": [
+        "Installing an older version shows an explicit warning; Android may block downgrades until the app is uninstalled, which deletes local app data. XYBROX never uninstalls the app automatically.",
+        "Updates require internet access and, on Android 8+, the 'Install unknown apps' permission for XYBROX."
+      ]
+    },
+    {
+      "versionCode": 21,
+      "versionName": "4.4.2",
+      "apk": "xybrox4.4.2.apk",
+      "date": "2026-12-28",
+      "size": 2206755,
+      "notes": "NEW UPDATE.... CHENG SETTING PAGE and add futures bug fixes."
+    },
+    {
+      "versionCode": 19,
+      "versionName": "4.4-beta",
+      "apk": "XYBROX.apk",
+      "date": "2026-12-28",
+      "size": 1594314,
+      "notes": ""
+    }
+  ]
+}

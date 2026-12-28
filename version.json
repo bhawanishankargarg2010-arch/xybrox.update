@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "4.4.2",
-  "apk": "xybrox4.4.2.apk",
-  "notes": "NEW UPDATE.... CHENG SETTING PAGE and add futures bug fixes."
+  "versionCode": 22,
+  "versionName": "4.4.3",
+  "apk": "xybrox4.4.3.apk",
+  "notes": "NEW UPDATE.... Update History, safe install/rollback, reliable update checks, pull-to-refresh and Updates section in Settings."
 }

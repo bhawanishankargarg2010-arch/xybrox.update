@@ -1,6 +1,22 @@
 {
   "notifications": [
     {
+      "id": "v4.4.3-update",
+      "type": "update",
+      "versionName": "4.4.3",
+      "versionCode": 22,
+      "title": "🚀 XYBROX 4.4.3 aa gaya",
+      "description": "Update History, safe rollback aur behtar update checks.",
+      "date": "2026-12-28",
+      "notes": [
+        "Update History + full release details",
+        "Older version install with warnings and APK validation",
+        "Pull-to-refresh on Home, Update History, XYROBOX and Notifications",
+        "Reliable update checks with auto-check setting"
+      ],
+      "action": { "label": "Update Now", "type": "update" }
+    },
+    {
       "id": "v4.4.2-update",
       "type": "update",
       "versionName": "4.4.2",
