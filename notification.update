@@ -1,29 +1,33 @@
 {
   "notifications": [
     {
-      "id": "notification-center-upgrade",
+      "id": "v4.4.1-update",
+      "type": "update",
+      "versionName": "4.4.1-beta",
+      "versionCode": 20,
+      "title": "🚀 XYBROX 4.4.1 aa gaya",
+      "description": "Behtar Notification Center.",
+      "date": "2026-12-28",
+      "notes": ["Upar floating banner", "Update Now button", "Har notification ki poori details"],
+      "action": { "label": "Update Now", "type": "update" }
+    },
+    {
+      "id": "explore-xyrobox",
+      "type": "feature",
+      "title": "XYROBOX dekhiye",
+      "description": "Games, Music, Calculator aur Tools ek hi jagah.",
+      "date": "2026-12-28",
+      "action": { "label": "Explore Now", "type": "open", "screen": "xyrobox" }
+    },
+    {
+      "id": "v4.3-beta",
+      "type": "announcement",
       "versionName": "4.3-beta",
       "versionCode": 18,
-      "title": "🔔 XYBROX Notification Center Upgrade",
-      "description": "A smarter way to stay updated!",
+      "title": "XYBROX 4.3 beta",
+      "description": "XYROBOX aur behtar Student Board.",
       "date": "2026-12-27",
-      "notes": [
-        "🚀 What's New?",
-        "",
-        "🔔 Improved Notification Center",
-        "- New notification banner",
-        "- Notifications disappear automatically after 5 seconds",
-        "- Tap banner to open full notification",
-        "- Unread count on bell icon",
-        "- Separate rectangular notification cards",
-        "- Action buttons for important updates",
-        "",
-        "✨ Never miss an important update!",
-        "",
-        "XYBROX — One Platform. More Possibilities."
-      ],
-      "buttonText": "Update Now",
-      "buttonAction": "update"
+      "notes": ["XYROBOX: games, Music, Calculator, Tools", "Student Board slides", "Notification bell"]
     }
   ]
 }
