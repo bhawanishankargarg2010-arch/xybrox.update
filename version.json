@@ -1,4 +1,10 @@
 {
+  "versionCode": 23,
+  "versionName": "4.5.0",
+  "apk": "xybrox4.5.0.apk",
+  "notes": "XYBROX 4.5.0 is here! Premium UI upgrade, Update History, Pull-to-Refresh, improved notifications and bug fixes."
+},
+{
   "versionCode": 22,
   "versionName": "4.4.3",
   "apk": "xybrox4.4.3.apk",
