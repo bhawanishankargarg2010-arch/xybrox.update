@@ -1,27 +1,27 @@
 {
-  "id": "v4.5.0-update",
-  "type": "update",
-  "versionName": "4.5.0",
-  "versionCode": 23,
-  "title": "🚀 XYBROX 4.5.0 aa gaya!",
-  "description": "XYBROX ka naya premium experience ab available hai.",
-  "date": "2026-12-29",
-  "notes": [
-    "Premium UI and dashboard improvements",
-    "New Update History section",
-    "Older version details and rollback options",
-    "Pull-to-Refresh improvements",
-    "New Notification System",
-    "Version detection and APK validation improvements",
-    "Performance improvements and bug fixes"
-  ],
-  "action": {
-    "label": "Update Now",
-    "type": "update"
-  }
-},
-{
   "notifications": [
+    {
+      "id": "v4.5.0-update",
+      "type": "update",
+      "versionName": "4.5.0",
+      "versionCode": 23,
+      "title": "🚀 XYBROX 4.5.0 aa gaya!",
+      "description": "XYBROX ka naya premium experience ab available hai.",
+      "date": "2026-12-29",
+      "notes": [
+        "Premium UI and dashboard improvements",
+        "New Update History section",
+        "Older version details and rollback options",
+        "Pull-to-Refresh improvements",
+        "New Notification System",
+        "Version detection and APK validation improvements",
+        "Performance improvements and bug fixes"
+      ],
+      "action": {
+        "label": "Update Now",
+        "type": "update"
+      }
+    },
     {
       "id": "v4.4.3-update",
       "type": "update",
@@ -33,10 +33,13 @@
       "notes": [
         "Update History + full release details",
         "Older version install with warnings and APK validation",
-        "Pull-to-refresh on Home, Update History, XYROBOX and Notifications",
-        "Reliable update checks with auto-check setting"
+        "Pull-to-refresh improvements",
+        "Reliable update checks"
       ],
-      "action": { "label": "Update Now", "type": "update" }
+      "action": {
+        "label": "Update Now",
+        "type": "update"
+      }
     },
     {
       "id": "v4.4.2-update",
@@ -46,8 +49,15 @@
       "title": "🚀 XYBROX 4.4.2 aa gaya",
       "description": "Behtar Notification Center.",
       "date": "2026-12-28",
-      "notes": ["Upar floating banner", "Update Now button", "Har notification ki poori details"],
-      "action": { "label": "Update Now", "type": "update" }
+      "notes": [
+        "Upar floating banner",
+        "Update Now button",
+        "Har notification ki poori details"
+      ],
+      "action": {
+        "label": "Update Now",
+        "type": "update"
+      }
     },
     {
       "id": "explore-xyrobox",
@@ -55,7 +65,11 @@
       "title": "XYROBOX dekhiye",
       "description": "Games, Music, Calculator aur Tools ek hi jagah.",
       "date": "2026-12-28",
-      "action": { "label": "Explore Now", "type": "open", "screen": "xyrobox" }
+      "action": {
+        "label": "Explore Now",
+        "type": "open",
+        "screen": "xyrobox"
+      }
     },
     {
       "id": "v4.3-beta",
@@ -65,7 +79,11 @@
       "title": "XYBROX 4.3 beta",
       "description": "XYROBOX aur behtar Student Board.",
       "date": "2026-12-27",
-      "notes": ["XYROBOX: games, Music, Calculator, Tools", "Student Board slides", "Notification bell"]
+      "notes": [
+        "XYROBOX: games, Music, Calculator, Tools",
+        "Student Board slides",
+        "Notification bell"
+      ]
     }
   ]
 }
