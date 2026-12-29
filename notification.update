@@ -1,4 +1,26 @@
 {
+  "id": "v4.5.0-update",
+  "type": "update",
+  "versionName": "4.5.0",
+  "versionCode": 23,
+  "title": "🚀 XYBROX 4.5.0 aa gaya!",
+  "description": "XYBROX ka naya premium experience ab available hai.",
+  "date": "2026-12-29",
+  "notes": [
+    "Premium UI and dashboard improvements",
+    "New Update History section",
+    "Older version details and rollback options",
+    "Pull-to-Refresh improvements",
+    "New Notification System",
+    "Version detection and APK validation improvements",
+    "Performance improvements and bug fixes"
+  ],
+  "action": {
+    "label": "Update Now",
+    "type": "update"
+  }
+},
+{
   "notifications": [
     {
       "id": "v4.4.3-update",
