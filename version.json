@@ -1,12 +1,20 @@
-{
-  "versionCode": 23,
-  "versionName": "4.5.0",
-  "apk": "xybrox4.5.0.apk",
-  "notes": "XYBROX 4.5.0 is here! Premium UI upgrade, Update History, Pull-to-Refresh, improved notifications and bug fixes."
-},
-{
-  "versionCode": 22,
-  "versionName": "4.4.3",
-  "apk": "xybrox4.4.3.apk",
-  "notes": "NEW UPDATE.... Update History, safe install/rollback, reliable update checks, pull-to-refresh and Updates section in Settings."
-}
+[
+  {
+    "versionCode": 24,
+    "versionName": "4.5.1",
+    "apk": "xybrox4.5.1.apk",
+    "notes": "XYBROX 4.5.1 is here! New features, improvements and bug fixes."
+  },
+  {
+    "versionCode": 23,
+    "versionName": "4.5.0",
+    "apk": "xybrox4.5.0.apk",
+    "notes": "XYBROX 4.5.0 is here! Premium UI upgrade, Update History, Pull-to-Refresh, improved notifications and bug fixes."
+  },
+  {
+    "versionCode": 22,
+    "versionName": "4.4.3",
+    "apk": "xybrox4.4.3.apk",
+    "notes": "NEW UPDATE.... Update History, safe install/rollback, reliable update checks, pull-to-refresh and Updates section in Settings."
+  }
+]
