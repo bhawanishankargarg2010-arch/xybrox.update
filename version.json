@@ -1,7 +1,6 @@
-[
-  {
-    "versionCode": 24,
-    "versionName": "4.5.1",
-    "apk": "xybrox4.5.1.apk",
-    "notes": "XYBROX 4.5.1 is here! New features, improvements and bug fixes."
-  }
+{
+  "versionCode": 24,
+  "versionName": "4.5.1",
+  "apk": "xybrox4.5.1.apk",
+  "notes": "XYBROX 4.5.1 is here! New features, improvements and bug fixes."
+}
