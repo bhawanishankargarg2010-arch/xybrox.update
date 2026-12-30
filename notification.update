@@ -1,6 +1,25 @@
 {
   "notifications": [
     {
+      "id": "v4.5.1-update",
+      "type": "update",
+      "versionName": "4.5.1",
+      "versionCode": 24,
+      "title": "🚀 XYBROX 4.5.1 aa gaya!",
+      "description": "XYBROX ka naya update ab available hai.",
+      "date": "2026-12-30",
+      "notes": [
+        "New features and improvements",
+        "Performance improvements",
+        "Bug fixes",
+        "Better app experience"
+      ],
+      "action": {
+        "label": "Update Now",
+        "type": "update"
+      }
+    },
+    {
       "id": "v4.5.0-update",
       "type": "update",
       "versionName": "4.5.0",
